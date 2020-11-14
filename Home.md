@@ -1,1 +1,1 @@
-This in the home of development of JANA 2. Project is just starting so not a lot to see at the moment.
+This was the origin of development of JANA 2. The project was moved to JeffersonLab/JANA2.
